@@ -16,4 +16,10 @@ I think about visuals, sound effects and level design. Now i have a good maps de
 
 From beginning I couldn't decide what my user authorization flow would be. I was sure about google account authorization, maybe later I could add some other methods, but its sufficient for start. 
 
-Fun part begins. And I was thinking that I could have some react-based hook or something for authorization, and the only thing for that to happen was to wire up somehow my excalibur js project with react app. In theory its possible, but I couldn't complete it on practice. 
+Fun part begins. And I was thinking that I could have some react-based hook or something for authorization, and the only thing for that to happen was to wire up somehow my excalibur js project with react app. In theory its possible, but I couldn't complete it on practice.
+
+I haven't worked with webpack, which is bundler for web apps required by excalibur. This was my first experience with webpack, and I wasn't pleased a lot. Adding to app a react application would complicate things for me enough to leave project for big time.
+
+So i decided to use plain firebase functions so authorize user. Currently pop-up blocked on first page visit, and nothing shows up. I should make an greeting page, with button for login.
+
+Another benefits provide react app: I might want to have some UI for players to tickle, alongside with game. This could involve game chat, user settings, managing friends etc. Handling this with excalibur could be challenging, while creating interactive forms is what I already experienced at. So benefits there are. This still might be a requirement.
