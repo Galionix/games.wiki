@@ -27,3 +27,13 @@ I haven't worked with webpack, which is bundler for web apps required by excalib
 So i decided to use plain firebase functions so authorize user. Currently pop-up blocked on first page visit, and nothing shows up. I should make an greeting page, with button for login.
 
 Another benefits provide react app: I might want to have some UI for players to tickle, alongside with game. This could involve game chat, user settings, managing friends etc. Handling this with excalibur could be challenging, while creating interactive forms is what I already experienced at. So benefits there are. This still might be a requirement.
+
+Generally that all a had to say for now. Also I think about items and chests, because I want players to obtain items, so it got me thinking of general concepts tied to it, such as:
+
+* Tracking already opened chests
+
+* Solving which items player can obtain from chests of different levels
+
+and so on.
+
+I have a lot of thoughts about some mechanics and improving development process, but haven't slept properly for a while. So now is the time. Good night project, although its day already.
