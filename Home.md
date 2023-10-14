@@ -1,3 +1,3 @@
 Welcome to the games wiki!
 
-Development Diaries
+[Development Diaries](https://github.com/Galionix/games/wiki/DevLog)
