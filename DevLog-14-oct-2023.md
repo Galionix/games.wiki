@@ -1,3 +1,5 @@
+### Small things done properly
+
 today I've finished some basic multiplayer movement, saving position when user closes browser, and restoring it. Basic viewing of movement another players.
 
 Also today I've started deployment process, with configuring dockerfile. This is enough for now, because I had to know hot to do it generally. Later on, I watched some tutorial videos for basic docker image creation and dockerfile. I already had a docker-compose file for my development flow, so db installing didn't bothered me. Chat GPT suggested some further steps and some of them got me thinking, because I haven't done it yet. These tasks:
