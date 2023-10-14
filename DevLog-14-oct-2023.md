@@ -1,0 +1,1 @@
+today I've finished some basic multiplayer movement, saving position when user closes browser, and restoring it. Basic viewing of movement another players.
