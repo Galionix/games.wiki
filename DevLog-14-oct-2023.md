@@ -36,4 +36,6 @@ Generally that all a had to say for now. Also I think about items and chests, be
 
 and so on.
 
+### Conclusion
+
 I have a lot of thoughts about some mechanics and improving development process, but haven't slept properly for a while. So now is the time. Good night project, although its day already.
